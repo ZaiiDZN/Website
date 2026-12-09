@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en" data-page="design">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Design — Zaivion Hampden</title>
+	<script src="transitions.js"></script>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300..600;1,300..600&family=Instrument+Serif:ital@0;1&family=Space+Mono&family=UnifrakturMaguntia&display=swap">
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<header class="site-header">
+		<a href="./" class="site-title">Zaivion Hampden</a>
+		<nav class="site-nav">
+			<a href="#index" data-overlay-open="index">Index</a>
+		</nav>
+	</header>
+
+	<section class="overlay overlay--index" id="index" aria-label="Index" hidden>
+		<div class="overlay-close-bar">
+			<a href="#" data-overlay-close>(Close)</a>
+		</div>
+		<nav class="overlay-content index-list">
+			<a href="architecture.html" style="--i: 0;" data-scramble>Architecture</a>
+			<a href="art.html" style="--i: 1;" data-scramble>Art</a>
+			<a href="design.html" style="--i: 2;" data-scramble>Design</a>
+			<a href="resume.html" style="--i: 3;" data-scramble>Resume/CV</a>
+		</nav>
+	</section>
+
+	<section class="overlay overlay--project" id="project" aria-label="Project" hidden data-no-hash>
+		<div class="overlay-content project-view">
+			<aside class="project-aside">
+				<div class="project-info"></div>
+				<div class="project-caption" aria-live="polite"></div>
+				<a href="#" class="project-close" data-overlay-close>(Close)</a>
+			</aside>
+			<div class="project-gallery"></div>
+		</div>
+	</section>
+
+	<main class="works">
+		<div class="works-row works-head columns">
+			<div class="col" style="--span: 4;"><hr></div>
+			<div class="col" style="--span: 7;">
+				<span class="caption">000 / 003</span>
+				<span class="work-title">Design</span>
+			</div>
+			<div class="col" style="--span: 1;"><hr></div>
+		</div>
+
+		<article class="works-row work work--soon columns">
+			<div class="col" style="--span: 4;">
+				<hr>
+				<div class="work-info">
+					<span class="caption">001</span>
+					<span class="work-title">Osmo Performance</span>
+				</div>
+			</div>
+			<div class="col work-images" style="--span: 8;">
+				<div class="work-image work-image--soon" style="--ratio: 16 / 9;" aria-label="Osmo Performance: coming soon"><span>Coming Soon</span></div>
+			</div>
+		</article>
+
+		<article class="works-row work work--soon columns">
+			<div class="col" style="--span: 4;">
+				<hr>
+				<div class="work-info">
+					<span class="caption">002</span>
+					<span class="work-title">Graphic Design</span>
+				</div>
+			</div>
+			<div class="col work-images" style="--span: 8;">
+				<div class="work-image work-image--soon" style="--ratio: 16 / 9;" aria-label="Graphic Design: coming soon"><span>Coming Soon</span></div>
+			</div>
+		</article>
+
+		<article class="works-row work work--soon columns">
+			<div class="col" style="--span: 4;">
+				<hr>
+				<div class="work-info">
+					<span class="caption">003</span>
+					<span class="work-title">Structural Analysis</span>
+				</div>
+			</div>
+			<div class="col work-images" style="--span: 8;">
+				<div class="work-image work-image--soon" style="--ratio: 16 / 9;" aria-label="Structural Analysis: coming soon"><span>Coming Soon</span></div>
+			</div>
+		</article>
+
+		<div class="works-row columns">
+			<div class="col" style="--span: 4;"><hr></div>
+			<div class="col" style="--span: 7;"><span class="caption">© Zaivion Hampden</span></div>
+			<div class="col" style="--span: 1;"><hr></div>
+		</div>
+	</main>
+
+	<script src="script.js"></script>
+</body>
+</html>

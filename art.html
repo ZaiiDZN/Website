@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en" data-page="art">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Art — Zaivion Hampden</title>
+	<script src="transitions.js"></script>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300..600;1,300..600&family=Instrument+Serif:ital@0;1&family=Space+Mono&family=UnifrakturMaguntia&family=Cormorant+Garamond:ital,wght@1,400;1,500&family=Playfair+Display:ital,wght@1,400;1,600&display=swap">
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<header class="site-header">
+		<a href="./" class="site-title">Zaivion Hampden</a>
+		<nav class="site-nav">
+			<a href="#index" data-overlay-open="index">Index,</a>
+			<a href="mailto:zhampden23@gmail.com?subject=Art%20Inquiry">Inquire</a>
+		</nav>
+	</header>
+
+	<section class="overlay overlay--index" id="index" aria-label="Index" hidden>
+		<div class="overlay-close-bar">
+			<a href="#" data-overlay-close>(Close)</a>
+		</div>
+		<nav class="overlay-content index-list">
+			<a href="architecture.html" style="--i: 0;" data-scramble>Architecture</a>
+			<a href="art.html" style="--i: 1;" data-scramble>Art</a>
+			<a href="design.html" style="--i: 2;" data-scramble>Design</a>
+			<a href="resume.html" style="--i: 3;" data-scramble>Resume/CV</a>
+		</nav>
+	</section>
+
+	<section class="overlay overlay--project overlay--collection" id="project" aria-label="Project" hidden data-no-hash>
+		<div class="overlay-content project-view">
+			<aside class="project-aside">
+				<div class="project-info"></div>
+				<div class="project-caption" aria-live="polite"></div>
+				<a href="#" class="project-close" data-overlay-close>(Close)</a>
+			</aside>
+			<div class="project-gallery"></div>
+		</div>
+	</section>
+
+	<main class="works">
+		<div class="works-row works-head columns">
+			<div class="col" style="--span: 4;"><hr></div>
+			<div class="col" style="--span: 7;">
+				<span class="caption">000 / 004</span>
+				<span class="work-title">Art</span>
+			</div>
+			<div class="col" style="--span: 1;"><hr></div>
+		</div>
+
+		<article class="works-row work columns">
+			<div class="col" style="--span: 4;">
+				<hr>
+				<div class="work-info">
+					<span class="caption">001</span>
+					<span class="work-title" data-title-font="awg"><em>All White Galleries</em></span>
+					<span class="caption-indented">Ceramics &amp; painting<br>Summer 2026</span>
+				</div>
+				<div class="work-description" hidden>
+					<p><em>All White Galleries</em> is my second creative collection, funded by the Brown University Art Fellowship Grant. Six multi-media pieces, all created in one summer.</p>
+					<p>When I first thought about making a new project, I wanted to create something extremely detailed, that showcased and proved my technical abilities. Eventually I realized that I was creating work for the validation of people I wanted to acknowledge me, not for myself and those who I wanted to feel seen. <em>All White Galleries</em> is a project fueled by the goal of self-actualisation and discovery. Looking at the finished project, I would say that <em>A.W.G.</em> was not what I originally envisioned. I am definitely not satisfied with certain things. However, I’ve learned that I don’t create art to be perfect. This project has become the home of some of my “quiet favorite” pieces. Their place in my art journey transformed from ideas that would be approved by some unknown viewer, to pieces that I felt comfortable pouring myself into.</p>
+				</div>
+				<a href="#" class="caption work-view" data-project-open data-overlay-open="project">[View...]</a>
+			</div>
+			<div class="col work-images" style="--span: 8;">
+				<button class="work-image" type="button" style="--ratio: 768 / 1024;" data-project-open data-overlay-open="project" data-thumb-only aria-label="View All White Galleries">
+					<img src="images/art/awg/cover.jpg" width="768" height="1024" alt="All White Galleries cover art" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 767 / 1024;" data-project-open data-overlay-open="project">
+					<img src="images/art/awg/piece-1-1.jpg" width="767" height="1024" alt="a flower blooms // concrete cracks, view 1" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>a flower blooms // concrete cracks</em></p><p class="piece-meta">5 x 5 x 5.5<br>White Stoneware, 2026</p><p class="piece-poem">Too often are we<br>Bound by the world ’round us<br>It’s time to let go.</p></div></template>
+					<img src="images/art/awg/piece-1-2.jpg" width="768" height="1024" alt="a flower blooms // concrete cracks, view 2" loading="lazy">
+					<img src="images/art/awg/piece-1-3.jpg" width="768" height="1024" alt="a flower blooms // concrete cracks, view 3" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 815 / 1024;" data-project-open data-overlay-open="project">
+					<img src="images/art/awg/piece-2-1.jpg" width="815" height="1024" alt="crossroads, spraypaint and oil on canvas" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>crossroads</em></p><p class="piece-meta">24 x 36<br>Spraypaint, Oil, on canvas, 2026</p><p class="piece-poem">What are you willing to give?<br>What are they willing to take?</p></div></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 768 / 1024;" data-project-open data-overlay-open="project">
+					<img src="images/art/awg/piece-3-1.jpg" width="768" height="1024" alt="MISTRESS PERFECTION, view 1" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>MISTRESS PERFECTION</em></p><p class="piece-meta">5.5 x 5.5 x 7<br>White Stoneware, 2026</p><p class="piece-poem">Perfection is my mistress.<br>The fleeting promise of her love,<br>And the poison of her words,<br>Blinds me from greatness.</p></div></template>
+					<img src="images/art/awg/piece-3-2.jpg" width="768" height="1024" alt="MISTRESS PERFECTION, view 2" loading="lazy">
+					<img src="images/art/awg/piece-3-3.jpg" width="768" height="1024" alt="MISTRESS PERFECTION, view 3" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 767 / 1024;" data-project-open data-overlay-open="project">
+					<img src="images/art/awg/piece-4-1.jpg" width="767" height="1024" alt="face in the crowd, view 1" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>face in the crowd</em></p><p class="piece-meta">6 x 6 x 5<br>White Stoneware, 2026</p><p class="piece-poem">I don’t remember<br>Too much about you.<br>To believe this is my path,<br>Is to absolve myself.<br>I will forever see<br>My brother’s face<br>In the crowd</p></div></template>
+					<img src="images/art/awg/piece-4-2.jpg" width="768" height="1024" alt="face in the crowd, view 2" loading="lazy">
+					<img src="images/art/awg/piece-4-3.jpg" width="768" height="1024" alt="face in the crowd, view 3" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1024 / 803;" data-project-open data-overlay-open="project">
+					<img src="images/art/awg/piece-5-1.jpg" width="1024" height="803" alt="not on the guest list, spraypaint and oil on canvas" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>not on the guest list</em></p><p class="piece-meta">24 x 36<br>Spraypaint, Oil, on canvas, 2026</p><p class="piece-poem">P.D.K.M.V.</p></div></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 767 / 1024;" data-project-open data-overlay-open="project">
+					<img src="images/art/awg/piece-6-1.jpg" width="767" height="1024" alt="I AM I AM I AM, view 1" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>I AM I AM I AM</em></p><p class="piece-meta">5 x 5 x 6<br>White Stoneware, 2026</p><p class="piece-poem">Unapologetic. Just sit back and watch.</p></div></template>
+					<img src="images/art/awg/piece-6-2.jpg" width="767" height="1024" alt="I AM I AM I AM, view 2" loading="lazy">
+					<img src="images/art/awg/piece-6-3.jpg" width="768" height="1024" alt="I AM I AM I AM, view 3" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 768 / 1024;" data-project-open data-overlay-open="project">
+					<img src="images/art/awg/cover.jpg" width="768" height="1024" alt="All White Galleries cover art" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Fin.</em></p></div></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 682 / 1024;" data-project-open data-overlay-open="project">
+					<img src="images/art/awg/showcase-1.jpg" width="682" height="1024" alt="All White Galleries in-person showcase, photo 1" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name">The Showcase</p><p class="piece-meta">August 28, 2026</p><p>For one night, <em>All White Galleries</em> left the screen and filled a room: a solo showcase of the collection (and a few extras), shown in person for the first time.</p><p>Set the mood with the <em>A.W.G.</em> <a href="https://open.spotify.com/playlist/1NH7HHLa0KiyiX4zlNBwYz?si=hRk2XVrIRnOUNIzeFinXKQ" target="_blank" rel="noopener">Spotify Mood Board</a>.</p></div></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1024 / 682;" data-project-open data-overlay-open="project">
+					<img src="images/art/awg/showcase-2.jpg" width="1024" height="682" alt="All White Galleries in-person showcase, photo 2" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1024 / 682;" data-project-open data-overlay-open="project">
+					<img src="images/art/awg/showcase-3.jpg" width="1024" height="682" alt="All White Galleries in-person showcase, photo 3" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 682 / 1024;" data-project-open data-overlay-open="project">
+					<img src="images/art/awg/showcase-4.jpg" width="682" height="1024" alt="All White Galleries in-person showcase, photo 4" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1024 / 682;" data-project-open data-overlay-open="project">
+					<img src="images/art/awg/showcase-5.jpg" width="1024" height="682" alt="All White Galleries in-person showcase, photo 5" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 682 / 1024;" data-project-open data-overlay-open="project">
+					<img src="images/art/awg/showcase-6.jpg" width="682" height="1024" alt="All White Galleries in-person showcase, photo 6" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 682 / 1024;" data-project-open data-overlay-open="project">
+					<img src="images/art/awg/showcase-7.jpg" width="682" height="1024" alt="All White Galleries in-person showcase, photo 7" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1024 / 682;" data-project-open data-overlay-open="project">
+					<img src="images/art/awg/showcase-8.jpg" width="1024" height="682" alt="All White Galleries in-person showcase, photo 8" loading="lazy">
+				</button>
+			</div>
+		</article>
+
+		<article class="works-row work columns">
+			<div class="col" style="--span: 4;">
+				<hr>
+				<div class="work-info">
+					<span class="caption">002</span>
+					<span class="work-title" data-title-font="itnfi"><em>I Think Narcissus Fell In</em></span>
+					<span class="caption-indented">Ceramics, poetry, graphics &amp; audio<br>2025</span>
+				</div>
+				<div class="work-description" hidden>
+					<p><em>“Ego is never truly the result of bad character, but rather the protection of a weak one. To be true to oneself, one must tear down their Ego and confront all flaws. Cleanse yourself, become anew.”</em></p>
+					<p>Embark on a journey to find yourself, encountering the manifestations of your flaws. Each piece is a manifestation of some part of you. Let them, the pictures, and the audios paint the scene of each moment in your journey. Some parts are scarier than others, but how else can you grow if you do not learn to accept the good and the bad?</p>
+				</div>
+				<a href="#" class="caption work-view" data-project-open data-overlay-open="project">[View...]</a>
+			</div>
+			<div class="col work-images" style="--span: 8;">
+				<button class="work-image" type="button" style="--ratio: 900 / 1200;" data-project-open data-overlay-open="project" data-thumb-only aria-label="View I Think Narcissus Fell In">
+					<img src="images/art/itnfi/cover.jpg" width="900" height="1200" alt="I Think Narcissus Fell In cover art: handwritten title over a hillside and pond" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1200 / 1600;" data-project-open data-overlay-open="project">
+					<img src="images/art/itnfi/piece-1-1.jpg" width="1200" height="1600" alt="Me., view 1" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Me.</em></p><p class="piece-meta">6" x 5" x 7.5"<br>Speckled Stoneware, 2025</p><div class="audio-player" data-src="audio/itnfi/piece-1.m4a"></div><p class="piece-poem">Let go, my child.<br>Reach out, place your faith in his hands.<br>We watch from afar,<br>how you stumble through the fog.<br>He was never truly there.</p></div></template>
+					<img src="images/art/itnfi/piece-1-2.jpg" width="1200" height="1600" alt="Me., view 2" loading="lazy">
+					<img src="images/art/itnfi/piece-1-3.jpg" width="1200" height="1600" alt="Me., view 3" loading="lazy">
+					<img src="images/art/itnfi/piece-1-4.jpg" width="1200" height="1600" alt="Me., view 4" loading="lazy">
+					<img src="images/art/itnfi/piece-1-design-1.jpg" data-stack width="1600" height="1600" alt="Me., graphic 1" loading="lazy">
+					<img src="images/art/itnfi/piece-1-design-2.jpg" data-stack width="1600" height="1600" alt="Me., graphic 2" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1200 / 1600;" data-project-open data-overlay-open="project">
+					<img src="images/art/itnfi/piece-2-1.jpg" width="1200" height="1600" alt="Name Your Price, view 1" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Name Your Price</em></p><p class="piece-meta">5" x 4" x 9"<br>Speckled Stoneware, 2025</p><div class="audio-player" data-src="audio/itnfi/piece-2.m4a"></div><p class="piece-poem">How much does your happiness cost?<br>Take a trip to find yourself,<br>just for him to fade away.<br>Burn away your despair,<br>rolled in countless desires.<br>Shed the wings of obligation,<br>for a single dose of freedom.<br>Memory doesn’t serve you well.<br>How much does your happiness cost?</p></div></template>
+					<img src="images/art/itnfi/piece-2-2.jpg" width="1199" height="1600" alt="Name Your Price, view 2" loading="lazy">
+					<img src="images/art/itnfi/piece-2-3.jpg" width="1200" height="1600" alt="Name Your Price, view 3" loading="lazy">
+					<img src="images/art/itnfi/piece-2-design-1.jpg" data-stack width="1600" height="1600" alt="Name Your Price, graphic 1" loading="lazy">
+					<img src="images/art/itnfi/piece-2-design-2.jpg" data-stack width="1600" height="1600" alt="Name Your Price, graphic 2" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1200 / 1600;" data-project-open data-overlay-open="project">
+					<img src="images/art/itnfi/piece-3-1.jpg" width="1200" height="1600" alt="Echoes Interlude, view 1" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Echoes Interlude</em></p><p class="piece-meta">7" x 6" x 8.5"<br>White Stoneware, 2025</p><div class="audio-player" data-src="audio/itnfi/piece-3.m4a"></div><p class="piece-poem">Keep calling out,<br>I revel in your shouts.<br>Drunk on vice, high on desire.<br>It’s my party, and I’ll die if I want to.</p><p class="piece-poem">Keep calling out,<br>I won’t answer.<br>You call me by that name,<br>but He isn’t Me, nor am I, Him.</p></div></template>
+					<img src="images/art/itnfi/piece-3-2.jpg" width="1200" height="1600" alt="Echoes Interlude, view 2" loading="lazy">
+					<img src="images/art/itnfi/piece-3-3.jpg" width="1200" height="1600" alt="Echoes Interlude, view 3" loading="lazy">
+					<img src="images/art/itnfi/piece-3-design-2.jpg" data-stack width="1600" height="1600" alt="Echoes Interlude, graphic" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1200 / 1600;" data-project-open data-overlay-open="project">
+					<img src="images/art/itnfi/piece-4-1.jpg" width="1200" height="1600" alt="Let’s Dance Until Sunday, view 1" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Let’s Dance Until Sunday</em></p><p class="piece-meta">6" x 6" x 8.5"<br>White Stoneware, 2025</p><div class="audio-player" data-src="audio/itnfi/piece-4.m4a"></div><p class="piece-poem">I think of what awaits me,<br>in the quiet of the forest.<br>But I remember you,<br>and our dance continues.<br>It frees me from burden,<br>but not my convictions.<br>The fire keeps them away,<br>but prying eyes linger.<br>What will become of me,<br>of us, when this is through?<br>I try not to dwell–<br>We dance through the night.</p></div></template>
+					<img src="images/art/itnfi/piece-4-2.jpg" width="1200" height="1600" alt="Let’s Dance Until Sunday, view 2" loading="lazy">
+					<img src="images/art/itnfi/piece-4-3.jpg" width="1200" height="1600" alt="Let’s Dance Until Sunday, view 3" loading="lazy">
+					<img src="images/art/itnfi/piece-4-design-1.jpg" data-stack width="1600" height="1600" alt="Let’s Dance Until Sunday, graphic 1" loading="lazy">
+					<img src="images/art/itnfi/piece-4-design-2.jpg" data-stack width="1600" height="1600" alt="Let’s Dance Until Sunday, graphic 2" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1200 / 1600;" data-project-open data-overlay-open="project">
+					<img src="images/art/itnfi/piece-5-1.jpg" width="1200" height="1600" alt="Death is a Stone Cast, view 1" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Death is a Stone Cast</em></p><p class="piece-meta">8" x 8" x 4"<br>B-Mix Stoneware, 2025</p><p class="piece-poem">a stone cast to the water<br>breaks the surface ever so simply,<br>making waves,<br>scattering reflections.<br>the splash, so sudden, so–<br>the surface returns to calm,<br>but my reflection is gone.<br>“You look exactly like your father,”<br>They say to me.</p></div></template>
+					<img src="images/art/itnfi/piece-5-2.jpg" width="1200" height="1600" alt="Death is a Stone Cast, view 2" loading="lazy">
+					<img src="images/art/itnfi/piece-5-3.jpg" width="1200" height="1600" alt="Death is a Stone Cast, view 3" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1199 / 1600;" data-project-open data-overlay-open="project">
+					<img src="images/art/itnfi/piece-6-1.jpg" width="1199" height="1600" alt="Me, Again., view 1" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Me, Again.</em></p><p class="piece-meta">6.5" x 6.5" x 7"<br>White Stoneware, 2025</p><div class="audio-player" data-src="audio/itnfi/piece-6.m4a"></div><p class="piece-poem">Hold fast, my child.<br>The steam cloaks more<br>than just the mirror.<br>Wipe it away and reach<br>for your reflection.<br>Blessed are the caterpillars<br>who become Butterflies.</p></div></template>
+					<img src="images/art/itnfi/piece-6-2.jpg" width="1200" height="1600" alt="Me, Again., view 2" loading="lazy">
+					<img src="images/art/itnfi/piece-6-3.jpg" width="1200" height="1600" alt="Me, Again., view 3" loading="lazy">
+					<img src="images/art/itnfi/piece-6-design-1.jpg" data-stack width="1600" height="1600" alt="Me, Again., graphic" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 900 / 1200;" data-project-open data-overlay-open="project">
+					<img src="images/art/itnfi/cover.jpg" width="900" height="1200" alt="I Think Narcissus Fell In cover art: handwritten title over a hillside and pond" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p><em>I Think Narcissus Fell In</em> is my first-ever directive collection, spanning 6 pieces designed and created over 3 months. The body of work draws on the Greek myth of Narcissus, subverting the idea that he died staring at his own reflection by instead posing that he died in an attempt to find it. The project was imagined in mixed media, with works spanning ceramics, poetry, graphics, and audio design. Having never seriously branched out with other media, this was a true challenge to my creative process. Reflecting on the journey of creating this collection, I’ve gained a new understanding of how to convey emotion in different ways, and this can only make me a better self-proclaimed ‘artist’.</p><p>Dedicated to my Mother and Father, who brought me into this world to create.<br>Rest in peace, Dad.</p><p>Special thanks to Rashid Johnson, Lawrence Ferlinghetti, Emmett Roth, and <a href="https://open.spotify.com/playlist/3owPvRJYxpsvmS7sbTHMqL?si=a2997fdbe27c4f13" target="_blank" rel="noopener">these artists</a>. And to my friends, your support means everything.</p></div></template>
+				</button>
+			</div>
+		</article>
+
+		<article class="works-row work columns">
+			<div class="col" style="--span: 4;">
+				<hr>
+				<div class="work-info">
+					<span class="caption">003</span>
+					<span class="work-title" data-title-font="archive"><em>Archive</em></span>
+					<span class="caption-indented">Raku-fired ceramics<br>November 2023</span>
+				</div>
+				<div class="work-description" hidden>
+					<p>November, 2023. Raku fired pieces uncovered. Mummified pottery reveals more about how we view the past.</p>
+				</div>
+				<a href="#" class="caption work-view" data-project-open data-overlay-open="project">[View...]</a>
+			</div>
+			<div class="col work-images" style="--span: 8;">
+				<button class="work-image" type="button" style="--ratio: 1414 / 1600;" data-project-open data-overlay-open="project" aria-label="View Archive">
+					<img src="images/art/archive/piece-1.jpg" width="1414" height="1600" alt="Reminder of the Past, raku-fired stoneware" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Reminder of the Past</em></p><p class="piece-meta">5.5 x 5.5 x 6.5<br>Raku-fire Stoneware, 2023</p><p class="piece-poem">Scars are evidence that wounds can heal and pain can fade.</p></div></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1010 / 1600;" data-project-open data-overlay-open="project">
+					<img src="images/art/archive/piece-2.jpg" width="1010" height="1600" alt="Forgotten, raku-fired stoneware" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Forgotten</em></p><p class="piece-meta">4.5 x 4.5 x 8<br>Raku-fire Stoneware, 2023</p><p class="piece-poem">To be forgotten is noble– it means that, at some point, you have lived.</p></div></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1368 / 1600;" data-project-open data-overlay-open="project">
+					<img src="images/art/archive/piece-3.jpg" width="1368" height="1600" alt="Reminiscent, raku-fired stoneware" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Reminiscent</em></p><p class="piece-meta">5.5 x 5.5 x 4.5<br>Raku-fire Stoneware, 2023</p><p class="piece-poem">Focusing on what you were distracts from what you are.</p></div></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1187 / 1600;" data-project-open data-overlay-open="project">
+					<img src="images/art/archive/piece-4.jpg" width="1187" height="1600" alt="Reconstruction, raku-fired stoneware" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Reconstruction</em></p><p class="piece-meta">6 x 6 x 6<br>Raku-fire Stoneware, 2023</p><p class="piece-poem">When picking up the pieces, it’s okay to miss one or two.</p></div></template>
+				</button>
+			</div>
+		</article>
+
+		<article class="works-row work columns">
+			<div class="col" style="--span: 4;">
+				<hr>
+				<div class="work-info">
+					<span class="caption">004</span>
+					<span class="work-title">Other Notable Work</span>
+					<span class="caption-indented">Ceramics<br>Selected pieces</span>
+				</div>
+				<div class="work-description" hidden></div>
+				<a href="#" class="caption work-view" data-project-open data-overlay-open="project">[View...]</a>
+			</div>
+			<div class="col work-images" style="--span: 8;">
+				<button class="work-image" type="button" style="--ratio: 768 / 1024;" data-project-open data-overlay-open="project" aria-label="View Other Notable Work">
+					<img src="images/art/notable/piece-20-1.jpg" width="768" height="1024" alt="Muscle Memory, view 1" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Muscle Memory</em></p><p class="piece-meta">5.5 x 5.5 x 6.5<br>Brown stoneware, acrylic, 2026</p><p class="piece-poem">An abstraction of passion and timely connection through the hand.</p></div></template>
+					<img src="images/art/notable/piece-20-2.jpg" width="767" height="1024" alt="Muscle Memory, view 2" loading="lazy">
+					<img src="images/art/notable/piece-20-3.jpg" width="768" height="1024" alt="Muscle Memory, view 3" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 768 / 1024;" data-project-open data-overlay-open="project">
+					<img src="images/art/notable/piece-19-1.jpg" width="768" height="1024" alt="Rotten Aftermath of the New Man, view 1" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Rotten Aftermath of the New Man</em></p><p class="piece-meta">4.5 x 5 x 5<br>Stoneware, 2026</p><p class="piece-poem">A response to Salvador Dali’s <em>Geopoliticus Child Watching the Birth of the New Man</em>. Born in the name of liberty. Today, you are a proponent of death and tears. Why should I be proud of a child who only knows exploitation? Shame is all I feel.</p></div></template>
+					<img src="images/art/notable/piece-19-2.jpg" width="767" height="1024" alt="Rotten Aftermath of the New Man, view 2" loading="lazy">
+					<img src="images/art/notable/piece-19-3.jpg" width="768" height="1024" alt="Rotten Aftermath of the New Man, view 3" loading="lazy">
+					<img src="images/art/notable/piece-19-4.jpg" width="794" height="701" alt="Rotten Aftermath of the New Man, view 4" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 768 / 1024;" data-project-open data-overlay-open="project">
+					<img src="images/art/notable/piece-18-1.jpg" width="768" height="1024" alt="Mother’s Day, view 1" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Mother’s Day</em></p><p class="piece-meta">5 x 6 x 8<br>Stoneware, 2026</p><p class="piece-poem">To the One and Only</p></div></template>
+					<img src="images/art/notable/piece-18-2.jpg" width="768" height="1024" alt="Mother’s Day, view 2" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1200 / 1600;" data-project-open data-overlay-open="project">
+					<img src="images/art/notable/piece-17-1.jpg" width="1200" height="1600" alt="Make Do, and If Only, view 1" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Make Do, and If Only</em></p><p class="piece-meta">B-Mix Stoneware, Speckled Stoneware, 2025</p><p class="piece-poem">Throwaways from my project, “I Think Narcissus Fell In”.</p></div></template>
+					<img src="images/art/notable/piece-17-2.jpg" width="1200" height="1600" alt="Make Do, and If Only, view 2" loading="lazy">
+					<img src="images/art/notable/piece-17-3.jpg" width="1199" height="1600" alt="Make Do, and If Only, view 3" loading="lazy">
+					<img src="images/art/notable/piece-17-4.jpg" width="1199" height="1600" alt="Make Do, and If Only, view 4" loading="lazy">
+					<img src="images/art/notable/piece-17-5.jpg" width="1199" height="1600" alt="Make Do, and If Only, view 5" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1200 / 1600;" data-project-open data-overlay-open="project">
+					<img src="images/art/notable/piece-16-1.jpg" width="1200" height="1600" alt="Jupiter, view 1" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Jupiter</em></p><p class="piece-meta">B-Mix Stoneware, 2025</p></div></template>
+					<img src="images/art/notable/piece-16-2.jpg" width="1200" height="1600" alt="Jupiter, view 2" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1200 / 1600;" data-project-open data-overlay-open="project">
+					<img src="images/art/notable/piece-15-1.jpg" width="1200" height="1600" alt="No Littering, view 1" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>No Littering</em></p><p class="piece-meta">Black Stoneware, 2025</p><p class="piece-poem">“There’s a hefty fine for throwing away emotions like that, son!”</p></div></template>
+					<img src="images/art/notable/piece-15-2.jpg" width="1200" height="1600" alt="No Littering, view 2" loading="lazy">
+					<img src="images/art/notable/piece-15-3.jpg" width="1200" height="1600" alt="No Littering, view 3" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1377 / 1600;" data-project-open data-overlay-open="project">
+					<img src="images/art/notable/piece-14-1.jpg" width="1377" height="1600" alt="to disarrange., view 1" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>to disarrange.</em></p><p class="piece-meta">7" x 6" x 4"<br>Black Stoneware, 2025</p><p class="piece-poem">Shoutout to Richard Serra</p></div></template>
+					<img src="images/art/notable/piece-14-2.jpg" width="1311" height="1600" alt="to disarrange., view 2" loading="lazy">
+					<img src="images/art/notable/piece-14-3.jpg" width="1200" height="1600" alt="to disarrange., view 3" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1387 / 1600;" data-project-open data-overlay-open="project">
+					<img src="images/art/notable/piece-13-1.jpg" width="1387" height="1600" alt="Dragged Along, view 1" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Dragged Along</em></p><p class="piece-meta">9" x 8.5" x 7.5"<br>Brown Stoneware, 2024</p><p class="piece-poem">Losing yourself by virtue of another.</p></div></template>
+					<img src="images/art/notable/piece-13-2.jpg" width="1348" height="1600" alt="Dragged Along, view 2" loading="lazy">
+					<img src="images/art/notable/piece-13-3.jpg" width="1306" height="1600" alt="Dragged Along, view 3" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1350 / 1600;" data-project-open data-overlay-open="project">
+					<img src="images/art/notable/piece-12-1.jpg" width="1350" height="1600" alt="Neon Guts, view 1" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Neon Guts</em></p><p class="piece-meta">7" x 7" x 6"<br>Brown Stoneware, 2024</p><p class="piece-poem">“Underneath the surface we are all colorful.”</p></div></template>
+					<img src="images/art/notable/piece-12-2.jpg" width="1200" height="1600" alt="Neon Guts, view 2" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1226 / 1600;" data-project-open data-overlay-open="project">
+					<img src="images/art/notable/piece-11-1.jpg" width="1226" height="1600" alt="Wounded, view 1" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Wounded</em></p><p class="piece-meta">6.5" x 6.5" x 8.5"<br>Brown Stoneware, 2024</p><p class="piece-poem">A vase that has been injured and destroyed. Glazed in two blues.</p></div></template>
+					<img src="images/art/notable/piece-11-2.jpg" width="1300" height="1600" alt="Wounded, view 2" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1261 / 1600;" data-project-open data-overlay-open="project">
+					<img src="images/art/notable/piece-10-1.jpg" width="1261" height="1600" alt="Awo" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Awo</em></p><p class="piece-meta">7" x 7" x 7"<br>English Porcelain, 2023</p><p class="piece-poem">Life and death are one and the same. From birth, we are dying.</p></div></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1600 / 1328;" data-project-open data-overlay-open="project">
+					<img src="images/art/notable/piece-9-1.jpg" width="1600" height="1328" alt="Bubble Bowls" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Bubble Bowls</em></p><p class="piece-meta">6" x 6" x 2.5"<br>White Porcelain, 2023</p><p class="piece-poem">A pair of bowls decorated with underglaze bubbling.</p></div></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1130 / 1600;" data-project-open data-overlay-open="project">
+					<img src="images/art/notable/piece-8-1.jpg" width="1130" height="1600" alt="Beach Vase" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Beach Vase</em></p><p class="piece-meta">English Porcelain</p><p class="piece-poem">Medium-sized vase glazed with a transition of blues.</p></div></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1313 / 1600;" data-project-open data-overlay-open="project">
+					<img src="images/art/notable/piece-7-1.jpg" width="1313" height="1600" alt="White Serving Set" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>White Serving Set</em></p><p class="piece-meta">White Porcelain</p><p class="piece-poem">A ‘pitcher’ and medium dinner tray, coated in clear gloss glaze.</p></div></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1114 / 1600;" data-project-open data-overlay-open="project">
+					<img src="images/art/notable/piece-6-1.jpg" width="1114" height="1600" alt="Amalgamation" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Amalgamation</em></p><p class="piece-meta">Brown Stoneware</p><p class="piece-poem">Hand-built sculpture decorated with every glaze I mixed and altered.</p></div></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1199 / 1600;" data-project-open data-overlay-open="project">
+					<img src="images/art/notable/piece-5-1.jpg" width="1199" height="1600" alt="Grandma’s Old China" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Grandma’s Old China</em></p><p class="piece-meta">English Porcelain</p><p class="piece-poem">“How much do you think we can get for these?”</p></div></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1299 / 1600;" data-project-open data-overlay-open="project">
+					<img src="images/art/notable/piece-4-1.jpg" width="1299" height="1600" alt="Golden Speckles" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Golden Speckles</em></p><p class="piece-meta">Brown Stoneware</p><p class="piece-poem">A medium-sized piece coated with a blue and gold crystal glaze.</p></div></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1508 / 1600;" data-project-open data-overlay-open="project">
+					<img src="images/art/notable/piece-3-1.jpg" width="1508" height="1600" alt="Campfire" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Campfire</em></p><p class="piece-meta">Brown Stoneware</p><p class="piece-poem">A pot decorated with a custom glaze recipe.</p></div></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1440 / 1600;" data-project-open data-overlay-open="project">
+					<img src="images/art/notable/piece-2-1.jpg" width="1440" height="1600" alt="Turquoise Froth" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Turquoise Froth</em></p><p class="piece-meta">Brown Stoneware</p><p class="piece-poem">Vase decorated with translucent green and blue glazes.</p></div></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1133 / 1600;" data-project-open data-overlay-open="project">
+					<img src="images/art/notable/piece-1-1.jpg" width="1133" height="1600" alt="Starry Night" loading="lazy">
+					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Starry Night</em></p><p class="piece-meta">Brown Stoneware</p><p class="piece-poem">Small vase glazed with a fluid blue glaze.</p></div></template>
+				</button>
+			</div>
+		</article>
+
+		<div class="works-row columns">
+			<div class="col" style="--span: 4;"><hr></div>
+			<div class="col" style="--span: 7;"><span class="caption">© Zaivion Hampden</span></div>
+			<div class="col" style="--span: 1;"><hr></div>
+		</div>
+	</main>
+
+	<script src="script.js"></script>
+</body>
+</html>

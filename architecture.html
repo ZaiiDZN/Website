@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en" data-page="architecture">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Architecture — Zaivion Hampden</title>
+	<script src="transitions.js"></script>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300..600;1,300..600&family=Instrument+Serif:ital@0;1&family=Space+Mono&family=UnifrakturMaguntia&display=swap">
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<header class="site-header">
+		<a href="./" class="site-title">Zaivion Hampden</a>
+		<nav class="site-nav">
+			<a href="#index" data-overlay-open="index">Index</a>
+		</nav>
+	</header>
+
+	<section class="overlay overlay--index" id="index" aria-label="Index" hidden>
+		<div class="overlay-close-bar">
+			<a href="#" data-overlay-close>(Close)</a>
+		</div>
+		<nav class="overlay-content index-list">
+			<a href="architecture.html" style="--i: 0;" data-scramble>Architecture</a>
+			<a href="art.html" style="--i: 1;" data-scramble>Art</a>
+			<a href="design.html" style="--i: 2;" data-scramble>Design</a>
+			<a href="resume.html" style="--i: 3;" data-scramble>Resume/CV</a>
+		</nav>
+	</section>
+
+	<section class="overlay overlay--project" id="project" aria-label="Project" hidden data-no-hash>
+		<div class="overlay-content project-view">
+			<aside class="project-aside">
+				<div class="project-info"></div>
+				<div class="project-caption" aria-live="polite"></div>
+				<a href="#" class="project-close" data-overlay-close>(Close)</a>
+			</aside>
+			<div class="project-gallery"></div>
+		</div>
+	</section>
+
+	<main class="works">
+		<div class="works-row works-head columns">
+			<div class="col" style="--span: 4;"><hr></div>
+			<div class="col" style="--span: 7;">
+				<span class="caption">000 / 004</span>
+				<span class="work-title">Architecture</span>
+				<a href="pdfs/portfolio.pdf" class="caption resume-download" download="Zaivion_Hampden_Architecture_Portfolio.pdf" data-check-file>[Download Current Portfolio]</a>
+			</div>
+			<div class="col" style="--span: 1;"><hr></div>
+		</div>
+
+		<article class="works-row work columns">
+			<div class="col" style="--span: 4;">
+				<hr>
+				<div class="work-info">
+					<span class="caption">001</span>
+					<span class="work-title"><em>Joint</em> – Street Mekka</span>
+					<span class="caption-indented">Fredenspark, Copenhagen<br>Spring 2026<br>Copenhagen Design Studio</span>
+				</div>
+				<div class="work-description" hidden><p><em>Joint</em> is the latest addition to the youth venue craze in Denmark. Located at the nexus of several grade schools, <em>Joint</em> provides a meeting point for children aged 11-18 to relax, socialize, and partake in several indoor and outdoor activities.</p><p>The programming focuses around three values: Social Overlapping, Accessibility, and Connection to Nature. Conceptually, <em>Joint</em> explores tension between the individual and the communal through fragmented form.</p></div>
+				<a href="#" class="caption work-view" data-project-open data-overlay-open="project">[View...]</a>
+			</div>
+			<div class="col work-images" style="--span: 8;">
+				<button class="work-image" type="button" style="--ratio: 2600 / 2549;" data-size="full" data-project-open data-overlay-open="project" aria-label="View Joint – Street Mekka">
+					<img src="images/architecture/joint/axon.jpg" width="2600" height="2549" alt="Axonometric view of Joint: fragmented brick volumes around a central courtyard, set among the neighbouring blocks" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 2600 / 1590;" data-size="large" data-project-open data-overlay-open="project">
+					<img src="images/architecture/joint/sequence.png" width="2600" height="1590" alt="Form sequence: three neighbouring courtyard blocks traced, combined into Active, Social and Creative wings, then extruded" loading="lazy">
+					<template class="image-caption"><p class="work-description">The form emerges from surrounding courtyard patterns and path networks, translating local spatial logic into a composition of offset volumes.</p><p class="work-description">Circulation and planes intersect to create moments of connection within an otherwise irregular and shifting whole. Unconventional, disjointed window placements reinforce this condition, expressing difference while maintaining a shared spatial identity.</p></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 2040 / 1500;" data-size="medium" data-project-open data-overlay-open="project">
+					<img src="images/architecture/joint/concept.png" width="2040" height="1500" alt="Concept diagram: a uniform window grid with isolated figures becomes irregular openings with varied social activity" loading="lazy">
+					<template class="image-caption"><p class="work-description"><em>Joint</em> strives to break away from the conformity of daily modern life. The spaces created by the buildings and streets in the neighborhood are irregular, but still serve as gathering spaces, and this translated to the irregular shapes found throughout the building’s form, social spaces, and facade.</p></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1766 / 633;" data-size="full" data-project-open data-overlay-open="project">
+					<img src="images/architecture/joint/elevation.png" width="1766" height="633" alt="Elevation of Joint: pink facade with scattered, irregular windows" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 2.655 / 1;" data-size="full" data-slides data-project-open data-overlay-open="project">
+					<img src="images/architecture/joint/plan-ground.png" width="2864" height="1855" alt="Ground floor plan of Joint with the surrounding site" loading="lazy">
+					<img src="images/architecture/joint/plan-first.png" width="2100" height="1890" alt="First floor plan of Joint" loading="lazy">
+					<template class="image-caption"><p class="work-description">The interior design of <em>Joint</em> calls back to the philosophy of breaking away from conforming spaces. Hangout and seating areas are irregular in form, featuring conversation pits and platforms. Unconventionally shaped furniture is placed throughout the building.</p><p class="work-description">The building’s key features include a series of nets designed to provide ‘hanging hammock’ spaces. ‘Hidden’ rooms are accessed by doors flush with the walls. Fractured skylights create interesting shadows throughout the building.</p></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 2.823 / 1;" data-size="large" data-slides data-project-open data-overlay-open="project">
+					<img src="images/architecture/joint/interior-a.jpg" width="1554" height="1128" alt="Interior render: social space with an irregular bench, skylights and a large graffiti mural" loading="lazy">
+					<img src="images/architecture/joint/interior-b.jpg" width="1558" height="1078" alt="Interior render: conversation pit and low partitions in front of a landscape mural" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 2340 / 1235;" data-size="full" data-caption="none" data-project-open data-overlay-open="project">
+					<img src="images/architecture/joint/section.jpg" width="2340" height="1235" alt="Section through Joint showing its low, connected volumes above the ground" loading="lazy">
+				</button>
+			</div>
+		</article>
+
+		<article class="works-row work columns">
+			<div class="col" style="--span: 4;">
+				<hr>
+				<div class="work-info">
+					<span class="caption">002</span>
+					<span class="work-title"><em>Frontier Sauna</em></span>
+					<span class="caption-indented">Nokken Strandvej, Copenhagen<br>Spring 2026<br>Copenhagen Design Studio</span>
+				</div>
+				<div class="work-description" hidden><p><em>Frontier Sauna</em> is a retreat for solitude and contemplation within Copenhagen’s harbour. The floating sauna is situated on Amager, surrounded by overgrown walking paths. <em>Frontier</em> acts as a secluded amenity created for the most hardcore of sauna enthusiasts.</p><p>Organic forms shape circulation, drawing users to intimate spaces. Public and private areas are distinct, yet remain intertwined through continuous movement. Swimming and kayak areas open the complex to a revitalized harbour. On the southern edge, the sauna overlooks the water, prompting stillness and reflection.</p></div>
+				<a href="#" class="caption work-view" data-project-open data-overlay-open="project">[View...]</a>
+			</div>
+			<div class="col work-images" style="--span: 8;">
+				<button class="work-image" type="button" style="--ratio: 1978 / 935;" data-project-open data-overlay-open="project" data-thumb-only aria-label="View Frontier Sauna">
+					<img src="images/architecture/frontier-sauna/image2-thumb.jpg" width="1978" height="935" alt="Frontier Sauna from the water: a circular timber deck with stepped seating around a central dipping pool" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 2600 / 935;" data-size="full" data-project-open data-overlay-open="project">
+					<img src="images/architecture/frontier-sauna/image2.jpg" width="2400" height="863" alt="Frontier Sauna from the water: a circular timber deck with stepped seating around a central dipping pool, the overgrown shore behind" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1 / 1;" data-size="large" data-project-open data-overlay-open="project">
+					<img src="images/architecture/frontier-sauna/site-plan.jpg" width="810" height="810" alt="Site plan: the floating sauna off the Amager shore, linked by a pier to the overgrown walking paths" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1 / 1;" data-size="medium" data-slides data-project-open data-overlay-open="project">
+					<img src="images/architecture/frontier-sauna/analysis-sun.webp" width="1600" height="1600" alt="Site analysis, sun path: the sun’s path over Nokken Strandvej through the year" loading="lazy">
+					<img src="images/architecture/frontier-sauna/analysis-population.webp" width="1600" height="1600" alt="Site analysis, population: population density around the site, highest in the apartment blocks across the harbour" loading="lazy">
+					<img src="images/architecture/frontier-sauna/analysis-roads.webp" width="1600" height="1600" alt="Site analysis, roads and paths: the street network across the harbour against the overgrown paths around the site" loading="lazy">
+					<template class="image-caption"><p class="work-description">A visit to the site produced three points of analysis that drive <em>Frontier Sauna</em>’s form. Path of the sun, contrasting urban layouts, and population+noise density. Nokken Strandvej is a recluse for those who want to get away from the bustle of Copenhagen, whether to run or sit on the piers.</p></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 2600 / 2260;" data-size="large" data-project-open data-overlay-open="project">
+					<img src="images/architecture/frontier-sauna/sequence.jpg" width="2400" height="2086" alt="Four sketches: a whirlpool spiral resolving step by step into the sauna’s curved plan" loading="lazy">
+					<template class="image-caption"><p class="work-description">Derived from the motion of a whirlpool, <em>Frontier</em>’s curves are integral to both its circulation and facilities. Some protrude upwards, others dip into the water. The vortex in the center transforms into an enclosed dipping area.</p></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 3104 / 3200;" data-size="full" data-project-open data-overlay-open="project">
+					<img src="images/architecture/frontier-sauna/plan.jpg" width="2328" height="2400" alt="Plan of Frontier Sauna: curved timber decks around a central dipping pool, with changing rooms by the pier and the sauna at the far edge" loading="lazy">
+					<template class="image-caption"><p class="work-description">While simple in program, <em>Frontier</em> explores the idea of movement through form. The experience through circulation weaves through different programming. Both swimming and walking embrace circular movement, and are interchangeable. Key features include a central dipping pool, diving bay, and topographical benches.</p><p class="work-description">The building closest to the shore contains changing rooms and toilets, while the further sauna is reduced in size to emphasize exclusivity and isolation. The open areas provide ample light for sunbathing.</p></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 3200 / 1280;" data-size="full" data-project-open data-overlay-open="project">
+					<img src="images/architecture/frontier-sauna/section.jpg" width="3200" height="1280" alt="Section through Frontier Sauna: the two buildings on the floating deck, with the curved walls rising and dipping between them" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1860 / 1839;" data-size="medium" data-project-open data-overlay-open="project">
+					<img src="images/architecture/frontier-sauna/waves.jpg" width="1860" height="1839" alt="Concept sketch: the curved walls built in section like waves, with misaligned crests and troughs framing views" loading="lazy">
+					<template class="image-caption"><p class="work-description">The two curves that extend past the buildings are built in section to resemble waves. The ‘crests’ and ‘troughs’ are misaligned on purpose, blocking and facilitating certain views.</p></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 2600 / 2548;" data-size="full" data-caption="none" data-project-open data-overlay-open="project">
+					<img src="images/architecture/frontier-sauna/image3.jpg" width="2400" height="2352" alt="Inside the sauna: bathers on timber benches under a dark curved roof, looking out over the harbour" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1020 / 574;" data-size="large" data-slides data-project-open data-overlay-open="project">
+					<img src="images/architecture/frontier-sauna/image6.jpg" width="1020" height="574" alt="A bather resting at the edge of the deck, the harbour and city behind" loading="lazy">
+					<img src="images/architecture/frontier-sauna/image1.jpg" width="1020" height="574" alt="Walking between the curved timber walls on the deck" loading="lazy">
+					<img src="images/architecture/frontier-sauna/image5.jpg" width="1020" height="574" alt="The stepped benches and central dipping pool" loading="lazy">
+				</button>
+			</div>
+		</article>
+
+		<article class="works-row work columns">
+			<div class="col" style="--span: 4;">
+				<hr>
+				<div class="work-info">
+					<span class="caption">003</span>
+					<span class="work-title"><em>Felice Westport</em></span>
+					<span class="caption-indented">Westport, Connecticut<br>Summer 2025<br>HGXDesign Internship</span>
+				</div>
+				<p class="work-description" hidden>During my summer at HGX, I worked on a number of projects, most notably being the restaurant <em>Felice</em>. My task was creating simple models and renderings that would provide the client a general idea of the space as it was designed. <em>Felice</em>’s most notable feature is the system of load-bearing columns, which are re-used from the previous tenants to add character. My renders also imagined a new vent system laid atop the bare ceiling framework.</p>
+				<a href="#" class="caption work-view" data-project-open data-overlay-open="project">[View...]</a>
+			</div>
+			<div class="col work-images" style="--span: 8;">
+				<button class="work-image" type="button" style="--ratio: 16 / 9;" data-project-open data-overlay-open="project" aria-label="View Felice Westport">
+					<img src="images/architecture/felice/render-1.jpg" width="1920" height="1080" alt="Felice dining room: tables and booths among dark load-bearing columns under an exposed timber ceiling" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 16 / 9;" data-project-open data-overlay-open="project">
+					<img src="images/architecture/felice/render-2.jpg" width="1920" height="1080" alt="Long brick-walled dining room with banquette seating beneath the exposed ceiling joists" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 2152 / 1396;" data-project-open data-overlay-open="project">
+					<img src="images/architecture/felice/plan.jpg" width="2152" height="1396" alt="Felice floor plan: dining room, bar, wine room and kitchen, seating 104" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 16 / 9;" data-project-open data-overlay-open="project">
+					<img src="images/architecture/felice/render-4.jpg" width="1920" height="1080" alt="Curved booths around a column beside large windows looking out at a sunset skyline" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 2252 / 1458;" data-project-open data-overlay-open="project">
+					<img src="images/architecture/felice/elevation-bar.jpg" width="2252" height="1458" alt="Interior elevation of the stone bar beneath the existing wood ceiling, with a new duct running along the top" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 16 / 9;" data-project-open data-overlay-open="project">
+					<img src="images/architecture/felice/render-3.jpg" width="1920" height="1080" alt="Granite-topped bar with stools, lit by a warm glowing wall" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 2152 / 1396;" data-project-open data-overlay-open="project">
+					<img src="images/architecture/felice/elevation-dining.jpg" width="2152" height="1396" alt="Interior elevation of the dining room wall with tall windows, pendant lights and table settings" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 16 / 9;" data-project-open data-overlay-open="project">
+					<img src="images/architecture/felice/render-5.jpg" width="1920" height="1080" alt="Lounge seating and a granite counter, with the brick dining room beyond" loading="lazy">
+				</button>
+			</div>
+		</article>
+
+		<article class="works-row work work--soon columns">
+			<div class="col" style="--span: 4;">
+				<hr>
+				<div class="work-info">
+					<span class="caption">004</span>
+					<span class="work-title">Environmental Education Center</span>
+					<span class="caption-indented">Providence, RI<br>Spring 2025<br>Intermediate Design Studio</span>
+				</div>
+			</div>
+			<div class="col work-images" style="--span: 8;">
+				<div class="work-image work-image--soon" style="--ratio: 16 / 9;" aria-label="Environmental Education Center: coming soon"><span>Coming Soon</span></div>
+			</div>
+		</article>
+
+		<div class="works-row columns">
+			<div class="col" style="--span: 4;"><hr></div>
+			<div class="col" style="--span: 7;"><span class="caption">© Zaivion Hampden</span></div>
+			<div class="col" style="--span: 1;"><hr></div>
+		</div>
+	</main>
+
+	<script src="script.js"></script>
+</body>
+</html>

@@ -1,268 +1,70 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-page="home">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>zaivion hampden - Home</title>
-    <link rel="stylesheet" href="styles.css">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Zaivion Hampden</title>
+	<script src="transitions.js"></script>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300..600;1,300..600&family=Instrument+Serif:ital@0;1&family=Space+Mono&family=UnifrakturMaguntia&display=swap">
+	<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <main class="home-page">
-            <!-- Home background gallery (random layout on each load) -->
-            <div class="home-background-gallery" id="home-background-gallery"></div>
+	<header class="site-header">
+		<a href="./" class="site-title">Zaivion Hampden</a>
+		<nav class="site-nav">
+			<a href="#index" data-overlay-open="index">Index,</a>
+			<a href="#information" data-overlay-open="information">Information</a>
+		</nav>
+	</header>
 
-        <!-- Overlay Content (Translucent, in front) -->
-        <div class="overlay-content">
-            <!-- Name Header -->
-            <section class="name-header">
-                <div class="container">
-                    <h1 class="main-name">
-                        <i></i><br>
-                        <span class="name-text" id="home-name-text">zaivion hampden.</span>
-                    </h1>
-                </div>
-            </section>
+	<section class="overlay" id="information" aria-label="Information" hidden>
+		<div class="overlay-content columns">
+			<div class="col" style="--span: 4;">
+				Zaivion Hampden
+				<div class="info-links">
+					<a href="mailto:zhampden23@gmail.com">zhampden23@gmail.com</a><br>
+					<a href="https://www.instagram.com/zaydoesclay" target="_blank" rel="noopener">Instagram</a><br>
+					<a href="https://www.linkedin.com/in/zaivionhampden" target="_blank" rel="noopener">LinkedIn</a>
+				</div>
+			</div>
+			<div class="col" style="--span: 6;">
+				Zaivion Hampden is a student studying Architectural Design at Brown University, based in New York City and Providence, RI. His work spans general design, architecture, and ceramic sculpture.
+			</div>
+			<div class="col col--right" style="--span: 2;">
+				<a href="#" data-overlay-close>(Close)</a>
+			</div>
+		</div>
+	</section>
 
-            <!-- Info Section - Two Columns -->
-            <section class="info-section">
-                <div class="two-column">
-                    <div class="column-left">
-                        <div class="section-label">ABOUT ME</div>
-                        <hr class="section-divider">
-                        <div id="home-about-me-content">
-                        <p>Tincidunt arcu non sodales neque sodales ut etiam sit. A cras semper auctor neque vitae tempus quam pellentesque nec.</p>
-                        <p>Fames ac turpis egestas integer eget aliquet nibh praesent tristique. Quis hendrerit dolor magna eget. Nec sagittis aliquam malesuada bibendum arcu. Nibh ipsum consequat nisl vel pretium. Tincidunt ornare massa eget egestas purus viverra accumsan in. Et netus et malesuada fames ac turpis egestas sed tempus. Mauris ultrices eros in cursus. Netus et malesuada fames ac. Morbi enim nunc faucibus a. Mus mauris vitae ultricies leo integer malesuada nunc.</p>
-                        </div>
-                    </div>
-                    <div class="column-right">
-                        <div class="home-right-block">
-                            <div class="section-label">CURRENT WORK</div>
-                            <hr class="section-divider">
-                            <div id="home-current-work-content">
-                            <p>Zaivion has just completed his first collection, I Think Narcissus Fell In, marking the beginning of a new era. This era is defined by a new understanding of ceramics, where he explores new techniques and media to improve his ability to evoke emotion with his art. Currently, he is pursuing his degree and his art abroad in Copenhagen, Denmark. While traveling, Zaivion plans to utilize his experiences abroad to inform new work and possibly a new collection. Once summer begins, Zaivion will resume commissioned work.</p>
-                            </div>
-                        </div>
-                        <div class="home-right-block">
-                            <div class="section-label">ACCOMPLISHMENTS</div>
-                            <hr class="section-divider">
-                            <div id="home-accomplishments-content"></div>
-                        </div>
-                    </div>
-                </div>
-            </section>
+	<section class="overlay overlay--index" id="index" aria-label="Index" hidden>
+		<div class="overlay-close-bar">
+			<a href="#" data-overlay-close>(Close)</a>
+		</div>
+		<nav class="overlay-content index-list">
+			<a href="architecture.html" style="--i: 0;" data-scramble>Architecture</a>
+			<a href="art.html" style="--i: 1;" data-scramble>Art</a>
+			<a href="design.html" style="--i: 2;" data-scramble>Design</a>
+			<a href="resume.html" style="--i: 3;" data-scramble>Resume/CV</a>
+		</nav>
+	</section>
 
-            <!-- Navigation Links -->
-            <section class="nav-links-section">
-                <div class="nav-links-grid">
-                    <div class="nav-link-item">
-                        <a href="contact.html" class="nav-link-text"><b>contact</b></a>
-                    </div>
-                    <div class="nav-link-item">
-                        <a href="projects.html" class="nav-link-text"><b>collections / projects</b></a>
-                    </div>
-                    <div class="nav-link-item">
-                        <a href="notable-work.html" class="nav-link-text"><b>notable work</b></a>
-                    </div>
-                    <div class="nav-link-item">
-                        <a href="https://www.instagram.com/zaydoesclay" target="_blank" rel="noopener noreferrer" class="nav-link-text"><b>instagram</b></a>
-                    </div>
-                </div>
-            </section>
-        </div>
-    </main>
+	<main class="marquee-page">
+		<div class="marquee" data-speed="-7" data-friction="5">
+			<div class="marquee-track">
+				<div class="marquee-item" style="--scale: 0.62; --ratio: 4 / 5;"></div>
+				<div class="marquee-item" style="--scale: 0.86; --ratio: 3 / 2;"></div>
+				<div class="marquee-item" style="--scale: 1; --ratio: 2 / 3;"></div>
+				<div class="marquee-item" style="--scale: 0.4; --ratio: 1 / 1;"></div>
+				<div class="marquee-item" style="--scale: 0.74; --ratio: 5 / 4;"></div>
+				<div class="marquee-item" style="--scale: 0.52; --ratio: 3 / 4;"></div>
+				<div class="marquee-item" style="--scale: 0.94; --ratio: 4 / 3;"></div>
+				<div class="marquee-item" style="--scale: 0.34; --ratio: 3 / 5;"></div>
+			</div>
+		</div>
+	</main>
 
-    <script src="script.js"></script>
-    <script>
-        // Wrap *text* in <i>, **text** in <strong>, and [label](url) in links for home-data.txt
-        function formatHomeParagraph(text) {
-            const escaped = text
-                .replace(/&/g, '&amp;')
-                .replace(/</g, '&lt;')
-                .replace(/>/g, '&gt;');
-            return escaped
-                .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, label, url) => {
-                    if (url === 'showcase') {
-                        return `<button type="button" class="showcase-link">${label}</button>`;
-                    }
-                    return `<a href="${url}">${label}</a>`;
-                })
-                .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
-                .replace(/\*([^*]+)\*/g, '<i>$1</i>');
-        }
-
-        // Load home page text content from file
-        async function loadHomePageData() {
-            const dataPath = 'images/home/home-data.txt';
-            
-            try {
-                const response = await fetch(`${dataPath}?t=${Date.now()}`, { cache: 'no-store' });
-                if (!response.ok) {
-                    console.log('Home data file not found, using default content');
-                    return;
-                }
-                
-                const text = await response.text();
-                const lines = text.split('\n');
-                
-                let name = '';
-                let aboutMe = [];
-                let currentWork = [];
-                let accomplishments = [];
-                let accomplishmentEntry = [];
-                let inAboutMe = false;
-                let inCurrentWork = false;
-                let inAccomplishments = false;
-                
-                lines.forEach(line => {
-                    const trimmed = line.trim();
-                    const lowerTrimmed = trimmed.toLowerCase();
-                    
-                    if (trimmed.startsWith('name:')) {
-                        name = trimmed.substring(5).trim();
-                        inAboutMe = false;
-                        inCurrentWork = false;
-                        inAccomplishments = false;
-                    } else if (lowerTrimmed === 'about me:' || lowerTrimmed === 'about-me:' || lowerTrimmed.startsWith('about me')) {
-                        inAboutMe = true;
-                        inCurrentWork = false;
-                        inAccomplishments = false;
-                        aboutMe = [];
-                        // If there's text after the colon, add it
-                        const afterColon = trimmed.substring(trimmed.indexOf(':') + 1).trim();
-                        if (afterColon) {
-                            aboutMe.push(afterColon);
-                        }
-                    } else if (lowerTrimmed === 'current work:' || lowerTrimmed === 'current-work:' || lowerTrimmed.startsWith('current work')) {
-                        inCurrentWork = true;
-                        inAboutMe = false;
-                        inAccomplishments = false;
-                        currentWork = [];
-                        // If there's text after the colon, add it
-                        const afterColon = trimmed.substring(trimmed.indexOf(':') + 1).trim();
-                        if (afterColon) {
-                            currentWork.push(afterColon);
-                        }
-                    } else if (lowerTrimmed === 'accomplishments:' || lowerTrimmed.startsWith('accomplishments')) {
-                        inAccomplishments = true;
-                        inAboutMe = false;
-                        inCurrentWork = false;
-                        accomplishments = [];
-                        accomplishmentEntry = [];
-                        const afterColon = trimmed.substring(trimmed.indexOf(':') + 1).trim();
-                        if (afterColon) {
-                            accomplishmentEntry.push(afterColon);
-                        }
-                    } else if (inAboutMe) {
-                        // Empty line means new paragraph, otherwise continue current paragraph
-                        if (trimmed === '' && aboutMe.length > 0 && aboutMe[aboutMe.length - 1] !== '') {
-                            aboutMe.push(''); // Mark paragraph break
-                        } else if (trimmed) {
-                            if (aboutMe.length > 0 && aboutMe[aboutMe.length - 1] !== '') {
-                                // Continue current paragraph
-                                aboutMe[aboutMe.length - 1] += ' ' + trimmed;
-                            } else {
-                                // Start new paragraph
-                                aboutMe.push(trimmed);
-                            }
-                        }
-                    } else if (inCurrentWork) {
-                        // Empty line means new paragraph, otherwise continue current paragraph
-                        if (trimmed === '' && currentWork.length > 0 && currentWork[currentWork.length - 1] !== '') {
-                            currentWork.push(''); // Mark paragraph break
-                        } else if (trimmed) {
-                            if (currentWork.length > 0 && currentWork[currentWork.length - 1] !== '') {
-                                // Continue current paragraph
-                                currentWork[currentWork.length - 1] += ' ' + trimmed;
-                            } else {
-                                // Start new paragraph
-                                currentWork.push(trimmed);
-                            }
-                        }
-                    } else if (inAccomplishments) {
-                        if (trimmed === '') {
-                            if (accomplishmentEntry.length) {
-                                accomplishments.push(accomplishmentEntry);
-                                accomplishmentEntry = [];
-                            }
-                        } else {
-                            accomplishmentEntry.push(trimmed);
-                        }
-                    }
-                });
-
-                if (accomplishmentEntry.length) {
-                    accomplishments.push(accomplishmentEntry);
-                }
-                
-                // Update name
-                const nameElement = document.getElementById('home-name-text');
-                if (nameElement && name) {
-                    nameElement.textContent = name;
-                }
-                
-                // Update About Me - split by empty strings to create paragraphs
-                const aboutMeElement = document.getElementById('home-about-me-content');
-                if (aboutMeElement && aboutMe.length > 0) {
-                    const paragraphs = [];
-                    let currentPara = '';
-                    aboutMe.forEach(line => {
-                        if (line === '') {
-                            if (currentPara) {
-                                paragraphs.push(currentPara);
-                                currentPara = '';
-                            }
-                        } else {
-                            currentPara = currentPara ? currentPara + ' ' + line : line;
-                        }
-                    });
-                    if (currentPara) {
-                        paragraphs.push(currentPara);
-                    }
-                    aboutMeElement.innerHTML = paragraphs.map(para => `<p>${para}</p>`).join('');
-                }
-                
-                // Update Current Work - split by empty strings to create paragraphs
-                const currentWorkElement = document.getElementById('home-current-work-content');
-                if (currentWorkElement && currentWork.length > 0) {
-                    const paragraphs = [];
-                    let currentPara = '';
-                    currentWork.forEach(line => {
-                        if (line === '') {
-                            if (currentPara) {
-                                paragraphs.push(currentPara);
-                                currentPara = '';
-                            }
-                        } else {
-                            currentPara = currentPara ? currentPara + ' ' + line : line;
-                        }
-                    });
-                    if (currentPara) {
-                        paragraphs.push(currentPara);
-                    }
-                    currentWorkElement.innerHTML = paragraphs.map(para => `<p>${formatHomeParagraph(para)}</p>`).join('');
-                }
-
-                const accomplishmentsElement = document.getElementById('home-accomplishments-content');
-                if (accomplishmentsElement && accomplishments.length > 0) {
-                    accomplishmentsElement.innerHTML = accomplishments.map((entry) => {
-                        const title = entry[0] ? `<p class="accomplishment-title">${formatHomeParagraph(entry[0])}</p>` : '';
-                        const details = entry.slice(1).map((line) =>
-                            `<p class="accomplishment-detail">${formatHomeParagraph(line)}</p>`
-                        ).join('');
-                        return `<div class="accomplishment-item">${title}${details}</div>`;
-                    }).join('');
-                }
-            } catch (error) {
-                console.error('Error loading home page data:', error);
-            }
-        }
-        
-        // Load home data on page load
-        if (document.readyState === 'loading') {
-            document.addEventListener('DOMContentLoaded', loadHomePageData);
-        } else {
-            loadHomePageData();
-        }
-    </script>
+	<script src="script.js"></script>
 </body>
 </html>
