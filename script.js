@@ -131,9 +131,11 @@
 	const SECTIONS = [
 		{ name: 'Architecture', url: 'architecture.html' },
 		{ name: 'Art', url: 'art.html' },
+		{ name: 'Design', url: 'design.html' },
 	];
 	const ITEM_COUNT = 6;
-	const MIN_PER_SECTION = 2;
+	// Every section shows at least once; the rest of the six are picked at random from all projects.
+	const MIN_PER_SECTION = 1;
 	// Each tier caps both height (share of the max height) and width (vw), so wide and tall images read as the same size.
 	const TIERS = {
 		large: { height: 1, width: 72 },
@@ -144,6 +146,7 @@
 	const SECTION_TIERS = {
 		Architecture: ['large', 'large', 'large', 'medium'],
 		Art: ['small', 'small', 'medium', 'medium', 'large'],
+		Design: ['large', 'medium', 'medium'],
 	};
 	// Wide images are center-cropped to at most this width:height so they can scale up to the full height.
 	const MAX_ASPECT = 5 / 4;
@@ -161,8 +164,11 @@
 		const response = await fetch(url);
 		if (!response.ok) throw new Error(`${url}: ${response.status}`);
 		const doc = new DOMParser().parseFromString(await response.text(), 'text/html');
+		// A project marked data-home-strip="off" is left out; a .work-image marked data-home-strip picks its thumbnail.
 		return [...doc.querySelectorAll('.work')].map((work, index) => {
-			const image = work.querySelector('.work-image:not([data-thumb-only]) img');
+			if (work.dataset.homeStrip === 'off') return null;
+			const image = work.querySelector('.work-image[data-home-strip] img')
+				|| work.querySelector('.work-image:not([data-thumb-only]) img');
 			const title = work.querySelector('.work-title');
 			if (!image || !title) return null;
 			return {
