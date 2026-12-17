@@ -4,11 +4,11 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>Architecture — Zaivion Hampden</title>
-	<script src="transitions.js?v=20261209"></script>
+	<script src="transitions.js?v=20261217"></script>
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300..600;1,300..600&family=Instrument+Serif:ital@0;1&family=Space+Mono&family=UnifrakturMaguntia&display=swap">
-	<link rel="stylesheet" href="styles.css?v=20261209">
+	<link rel="stylesheet" href="styles.css?v=20261217">
 </head>
 <body>
 	<header class="site-header">
@@ -65,7 +65,7 @@
 			</div>
 			<div class="col work-images" style="--span: 8;">
 				<button class="work-image" type="button" style="--ratio: 2600 / 2549;" data-size="full" data-project-open data-overlay-open="project" aria-label="View Joint – Street Mekka">
-					<img src="images/architecture/joint/axon.jpg" width="2600" height="2549" alt="Axonometric view of Joint: fragmented brick volumes around a central courtyard, set among the neighbouring blocks" loading="lazy">
+					<img fetchpriority="high" src="images/architecture/joint/axon.jpg" srcset="images/architecture/joint/axon-sm.jpg 1000w, images/architecture/joint/axon.jpg 2600w" sizes="(max-width: 700px) 92vw, 34vw" width="2600" height="2549" alt="Axonometric view of Joint: fragmented brick volumes around a central courtyard, set among the neighbouring blocks">
 				</button>
 				<button class="work-image" type="button" style="--ratio: 2600 / 1590;" data-size="large" data-project-open data-overlay-open="project">
 					<img src="images/architecture/joint/sequence.png" width="2600" height="1590" alt="Form sequence: three neighbouring courtyard blocks traced, combined into Active, Social and Creative wings, then extruded" loading="lazy">
@@ -106,7 +106,7 @@
 			</div>
 			<div class="col work-images" style="--span: 8;">
 				<button class="work-image" type="button" style="--ratio: 1978 / 935;" data-project-open data-overlay-open="project" data-thumb-only aria-label="View Frontier Sauna">
-					<img src="images/architecture/frontier-sauna/image2-thumb.jpg" width="1978" height="935" alt="Frontier Sauna from the water: a circular timber deck with stepped seating around a central dipping pool" loading="lazy">
+					<img src="images/architecture/frontier-sauna/image2-thumb.jpg" srcset="images/architecture/frontier-sauna/image2-thumb-sm.jpg 1000w, images/architecture/frontier-sauna/image2-thumb.jpg 1978w" sizes="(max-width: 700px) 92vw, 34vw" width="1978" height="935" alt="Frontier Sauna from the water: a circular timber deck with stepped seating around a central dipping pool">
 				</button>
 				<button class="work-image" type="button" style="--ratio: 2600 / 935;" data-size="full" data-project-open data-overlay-open="project">
 					<img src="images/architecture/frontier-sauna/image2.jpg" width="2400" height="863" alt="Frontier Sauna from the water: a circular timber deck with stepped seating around a central dipping pool, the overgrown shore behind" loading="lazy">
@@ -159,7 +159,7 @@
 			</div>
 			<div class="col work-images" style="--span: 8;">
 				<button class="work-image" type="button" style="--ratio: 16 / 9;" data-project-open data-overlay-open="project" aria-label="View Felice Westport">
-					<img src="images/architecture/felice/render-1.jpg" width="1920" height="1080" alt="Felice dining room: tables and booths among dark load-bearing columns under an exposed timber ceiling" loading="lazy">
+					<img src="images/architecture/felice/render-1.jpg" srcset="images/architecture/felice/render-1-sm.jpg 1000w, images/architecture/felice/render-1.jpg 1920w" sizes="(max-width: 700px) 92vw, 34vw" width="1920" height="1080" alt="Felice dining room: tables and booths among dark load-bearing columns under an exposed timber ceiling">
 				</button>
 				<button class="work-image" type="button" style="--ratio: 16 / 9;" data-project-open data-overlay-open="project">
 					<img src="images/architecture/felice/render-2.jpg" width="1920" height="1080" alt="Long brick-walled dining room with banquette seating beneath the exposed ceiling joists" loading="lazy">
@@ -185,17 +185,50 @@
 			</div>
 		</article>
 
-		<article class="works-row work work--soon columns">
+		<article class="works-row work columns">
 			<div class="col" style="--span: 4;">
 				<hr>
 				<div class="work-info">
 					<span class="caption">004</span>
-					<span class="work-title">Environmental Education Center</span>
-					<span class="caption-indented">Providence, RI<br>Spring 2025<br>Intermediate Design Studio</span>
+					<span class="work-title"><em>Nature Lab</em> Rhode Island</span>
+					<span class="caption-indented">Jewelry District, Providence<br>Spring 2025<br>Intermediate Design Studio</span>
 				</div>
+				<div class="work-description" hidden><p><em>Nature Lab</em> is an environmental education center in Providence’s Jewelry District, set in the midst of restaurants, a children’s center, and offices. The building offers a place for community to study and learn about the natural world.</p><p>The main lot is accompanied by a secondary lot across the street, featuring an open seating area. Green spaces of both lots are home to the center’s tree farm, which provides vegetation for the surrounding area.</p></div>
+				<a href="#" class="caption work-view" data-project-open data-overlay-open="project">[View...]</a>
 			</div>
 			<div class="col work-images" style="--span: 8;">
-				<div class="work-image work-image--soon" style="--ratio: 16 / 9;" aria-label="Environmental Education Center: coming soon"><span>Coming Soon</span></div>
+				<button class="work-image" type="button" style="--ratio: 1573 / 1907;" data-size="full" data-project-open data-overlay-open="project" aria-label="View Nature Lab Rhode Island">
+					<img src="images/architecture/nature-lab/exterior.jpg" srcset="images/architecture/nature-lab/exterior-sm.jpg 825w, images/architecture/nature-lab/exterior.jpg 1573w" sizes="(max-width: 700px) 92vw, 34vw" width="1573" height="1907" alt="Nature Lab from the path: a concrete block with a glass greenhouse rising behind it and a timber entrance canopy" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 2400 / 2327;" data-size="medium" data-project-open data-overlay-open="project">
+					<img src="images/architecture/nature-lab/site-plan.jpg" width="2400" height="2327" alt="Site plan: Nature Lab and its tree farm on the main lot in the Jewelry District, with the secondary lot across the street" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1 / 1;" data-size="medium" data-slides data-project-open data-overlay-open="project">
+					<img src="images/architecture/nature-lab/concept-permeability.png" width="1400" height="1400" alt="Concept diagram, Permeability: a path cuts through the site and turns into the block" loading="lazy">
+					<img src="images/architecture/nature-lab/concept-subtraction.png" width="1400" height="1400" alt="Concept diagram, Subtraction: dashed cuts taken out of the block" loading="lazy">
+					<img src="images/architecture/nature-lab/concept-division.png" width="1400" height="1400" alt="Concept diagram, Division: a corridor splits the block into two sides" loading="lazy">
+					<template class="image-caption"><p class="work-description"><em>Nature Lab</em>’s concept begins with a singular block. Three overarching ideas alter how the block looks and sits in the site: Permeability, Subtraction, and Division. These ideas then inform the building’s realization in both form and orientation.</p></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1 / 1;" data-size="large" data-project-open data-overlay-open="project">
+					<img src="images/architecture/nature-lab/sequence.png" width="2400" height="2400" alt="Four axonometric steps: a single block, cuts taken from it, the block layered by program, and the final split form" loading="lazy">
+					<template class="image-caption"><p class="work-description">Positioned along a path that cuts through both the main and secondary lot, the building invites community from two directions. Cuts from the original block inform the final shape of the building. Inside, a corridor splits the block by density, informing the type of program on each side.</p></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1 / 1;" data-size="full" data-slides data-project-open data-overlay-open="project">
+					<img src="images/architecture/nature-lab/plan-0f.png" width="2160" height="2160" alt="Ground floor plan: lobby corridor, plant library, lecture hall, classroom, cafe and patio" loading="lazy">
+					<img src="images/architecture/nature-lab/plan-1f.png" width="2178" height="2178" alt="First floor plan: workshops and labs beside the open greenhouse" loading="lazy">
+					<img src="images/architecture/nature-lab/plan-2f.png" width="2178" height="2178" alt="Second floor plan: storage, admin offices and labs over the greenhouse" loading="lazy">
+					<template class="image-caption"><p class="work-description">One side of <em>Nature Lab</em> is cellular: classrooms, labs, and workshops are all contained within their own spaces. The top floor houses administrative offices. The other side holds fewer, larger spaces that flow into each other, like the cafe and lecture hall, and connected labs in the upper floors.</p><p class="work-description">The greenhouse is a two-story partition that is <em>Nature Lab</em>’s showpiece. The second floor only partially separates it, maximizing sunlight through the entire volume. It is a space for plant growth and research, and maintains the building’s purpose as visitors move between the floors.</p></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 2400 / 593;" data-size="full" data-caption="none" data-project-open data-overlay-open="project">
+					<img src="images/architecture/nature-lab/section.png" width="2400" height="593" alt="Section through Nature Lab: the cellular side, the central corridor, and the two-story greenhouse" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1834 / 2400;" data-size="full" data-project-open data-overlay-open="project">
+					<img src="images/architecture/nature-lab/atrium.jpg" width="1834" height="2400" alt="Inside the corridor: tall columns, a bridge overhead and visitors walking through" loading="lazy">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1762 / 703;" data-size="large" data-slides data-project-open data-overlay-open="project">
+					<img src="images/architecture/nature-lab/render-a.jpg" width="1762" height="703" alt="Nature Lab from the street: the concrete facade with long windows and the greenhouse roof above" loading="lazy">
+					<img src="images/architecture/nature-lab/render-b.jpg" width="1762" height="703" alt="Cut-away view of Nature Lab showing the floors, the greenhouse and the patio" loading="lazy">
+				</button>
 			</div>
 		</article>
 
@@ -206,6 +239,6 @@
 		</div>
 	</main>
 
-	<script src="script.js?v=20261209"></script>
+	<script src="script.js?v=20261217"></script>
 </body>
 </html>

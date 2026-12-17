@@ -4,11 +4,11 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>Design — Zaivion Hampden</title>
-	<script src="transitions.js?v=20261209"></script>
+	<script src="transitions.js?v=20261217"></script>
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300..600;1,300..600&family=Instrument+Serif:ital@0;1&family=Space+Mono&family=UnifrakturMaguntia&display=swap">
-	<link rel="stylesheet" href="styles.css?v=20261209">
+	<link rel="stylesheet" href="styles.css?v=20261217">
 </head>
 <body>
 	<header class="site-header">
@@ -51,42 +51,113 @@
 			<div class="col" style="--span: 1;"><hr></div>
 		</div>
 
-		<article class="works-row work work--soon columns">
+		<article class="works-row work columns">
 			<div class="col" style="--span: 4;">
 				<hr>
 				<div class="work-info">
 					<span class="caption">001</span>
-					<span class="work-title">Osmo Performance</span>
+					<span class="work-title">Structural Analysis: IKMZ Cottbus</span>
+					<span class="caption-indented">Cottbus, Germany<br>Fall 2025<br>Structural &amp; Architectural Analysis</span>
 				</div>
+				<div class="work-description" hidden><p>IKMZ is the library and media center for BTU Cottbus, designed by Herzog &amp; de Meuron and completed in 2004. My analysis focuses on the tension between the building’s soft, flowing exterior and the strict order inside it.</p><p>From the outside, IKMZ reads as one object: a curving glass skin printed with layered letters. Inside, a regular grid of columns carries every floor, while the floor plates shift from level to level so no two are the same. A pink spiral stair runs through the whole building, tying it all together.</p></div>
+				<a href="#" class="caption work-view" data-project-open data-overlay-open="project">[View...]</a>
 			</div>
 			<div class="col work-images" style="--span: 8;">
-				<div class="work-image work-image--soon" style="--ratio: 16 / 9;" aria-label="Osmo Performance: coming soon"><span>Coming Soon</span></div>
+				<button class="work-image" type="button" style="--ratio: 2400 / 1553;" data-thumb-only data-project-open data-overlay-open="project" aria-label="View Structural Analysis: IKMZ Cottbus">
+					<img fetchpriority="high" src="images/design/ikmz/hybrid-section.jpg" srcset="images/design/ikmz/hybrid-section-sm.jpg 1000w, images/design/ikmz/hybrid-section.jpg 2400w" sizes="(max-width: 700px) 92vw, 34vw" width="2400" height="1553" alt="Section-axonometric of IKMZ Cottbus">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 2300 / 1846;" data-size="large" data-project-open data-overlay-open="project">
+					<img src="images/design/ikmz/precedent-exterior.jpg" width="2300" height="1846" alt="IKMZ Cottbus at dusk: the curving glass skin, printed with layered letters, lit from within" loading="lazy">
+					<template class="image-caption"><p class="work-description">The first part of the project analyzes IKMZ through a series of diagrams. Each one focuses on a single issue, all drawn in the same graphic style so they read together as a set.</p></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1131 / 1600;" data-size="large" data-slides data-project-open data-overlay-open="project">
+					<img src="images/design/ikmz/plan-5.jpg" width="1131" height="1600" alt="Fifth floor plan, color-coded by zone" loading="lazy">
+					<img src="images/design/ikmz/plan-3.jpg" width="1131" height="1600" alt="Third floor plan, color-coded by zone" loading="lazy">
+					<img src="images/design/ikmz/plan-2.jpg" width="1626" height="2300" alt="Second floor plan, color-coded by zone" loading="lazy">
+					<template class="image-caption"><p class="work-description">Zoning: plans of three floors are colored by public, semi-private, and private use. Each floor is split into bands that run across the building, organized around the vertical cores.</p></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1936 / 1566;" data-size="large" data-slides data-project-open data-overlay-open="project">
+					<img src="images/design/ikmz/context.jpg" width="1936" height="1566" alt="Site and context: the building within the BTU campus and the surrounding blocks and green space of Cottbus" loading="lazy">
+					<img src="images/design/ikmz/geometry.png" width="2400" height="1829" alt="Geometry: the curving footprint traced back to circles of different sizes" loading="lazy">
+					<img src="images/design/ikmz/structure.jpg" width="2400" height="1601" alt="Structure: the field of columns inside the curving form" loading="lazy">
+					<img src="images/design/ikmz/enclosure.jpg" width="2400" height="2399" alt="Enclosure: the outer printed-glass skin lifted off the inner facade" loading="lazy">
+					<template class="image-caption"><p class="work-description">Site and context, geometry, structure, and enclosure. The curving footprint comes from circles of different sizes, pushed and pulled until the edge flows continuously. The structure and the double skin are then pulled apart to show how each one wraps the same form.</p></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 1553 / 2400;" data-size="full" data-slides data-project-open data-overlay-open="project">
+					<img src="images/design/ikmz/program.jpg" width="1553" height="2400" alt="Program: floor plates exploded around the service cores, coded by use" loading="lazy">
+					<img src="images/design/ikmz/circulation.jpg" width="2400" height="1553" alt="Circulation: spiral stairs and cross paths threaded through the full height" loading="lazy">
+					<template class="image-caption"><p class="work-description">Program and circulation. The floor plates are exploded around the service cores to separate the entries, lobby, cafe, lending, reading areas, and bookshelves. Spiral stairs and cross paths move through the full height of the building.</p></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 2400 / 1553;" data-size="full" data-project-open data-overlay-open="project">
+					<img src="images/design/ikmz/sequence.png" width="2400" height="1553" alt="Diagram sequence: wrap, extrude, insert, cut and remove" loading="lazy">
+					<template class="image-caption"><p class="work-description">The sequence breaks the building’s form down into five operations: wrap, extrude, insert, cut, and remove.</p></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 2300 / 1108;" data-size="large" data-project-open data-overlay-open="project">
+					<img src="images/design/ikmz/precedent-interior.jpg" width="2300" height="1108" alt="Inside IKMZ: a white desk, pink and green columns and the pink spiral stair" loading="lazy">
+					<template class="image-caption"><p class="work-description">The second part focuses on a single section cut. The bright colors of the interior and the pink spiral stair become the main subject.</p></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 2300 / 2013;" data-size="medium" data-project-open data-overlay-open="project">
+					<img src="images/design/ikmz/section.png" width="2300" height="2013" alt="Herzog &amp; de Meuron’s section through IKMZ" loading="lazy">
+					<template class="image-caption"><p class="work-description">Herzog &amp; de Meuron’s original section, which became the base for my hybrid drawing.</p></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 2400 / 1553;" data-size="full" data-project-open data-overlay-open="project">
+					<img src="images/design/ikmz/hybrid-section.jpg" width="2400" height="1553" alt="Section-axonometric: the cut exposes the stacked floors, the spiral stair and the curving glass skin" loading="lazy">
+					<template class="image-caption"><p class="work-description">A section-axonometric that shows life inside the building. Color highlights what the cut reveals: the shifting floors, the spiral stair rising through them, and the curved glass skin wrapping around everything.</p></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 2240 / 1680;" data-size="large" data-project-open data-overlay-open="project">
+					<img src="images/design/ikmz/precedent-facade.jpg" width="2240" height="1680" alt="Close-up of the facade: screen-printed glass panels held off the building on steel fixings" loading="lazy">
+					<template class="image-caption"><p class="work-description">The third part looks at how the building is put together, through a detail of the wall.</p></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 804 / 1118;" data-size="medium" data-project-open data-overlay-open="project">
+					<img src="images/design/ikmz/detail-magazine.png" width="804" height="1118" alt="Published wall section of IKMZ, DETAIL 6/2005" loading="lazy">
+					<template class="image-caption"><p class="work-description">The published wall section from DETAIL 6/2005. An outer layer of printed glass is held off the inner facade by aluminum spiders, mounted on steel columns.</p></template>
+				</button>
+				<button class="work-image" type="button" style="--ratio: 2400 / 1943;" data-size="full" data-project-open data-overlay-open="project">
+					<img src="images/design/ikmz/wall-detail.jpg" width="2400" height="1943" alt="3D wall detail: the printed outer glass, steel spider fixings and columns, and the inner glazed facade, with close-up callouts" loading="lazy">
+					<template class="image-caption"><p class="work-description">My 3D detail pulls these layers apart. The soft, lettered skin is actually built from a rigid kit of parts: printed glass, steel spiders and columns, and the inner glazing.</p></template>
+				</button>
 			</div>
 		</article>
 
-		<article class="works-row work work--soon columns">
+		<article class="works-row work columns">
 			<div class="col" style="--span: 4;">
 				<hr>
 				<div class="work-info">
 					<span class="caption">002</span>
 					<span class="work-title">Graphic Design</span>
 				</div>
+				<div class="work-description" hidden><p>I really enjoy graphic design. It gives me room to play with color, texture, and composition outside of architecture, and it’s how I build the look of my own projects.</p></div>
+				<a href="#" class="caption work-view" data-project-open data-overlay-open="project">[View...]</a>
 			</div>
 			<div class="col work-images" style="--span: 8;">
-				<div class="work-image work-image--soon" style="--ratio: 16 / 9;" aria-label="Graphic Design: coming soon"><span>Coming Soon</span></div>
+				<button class="work-image" type="button" style="--ratio: 1080 / 1440;" data-size="full" data-slides data-project-open data-overlay-open="project" aria-label="View Graphic Design">
+					<img src="images/design/graphic/awg-cover-1.jpg" srcset="images/design/graphic/awg-cover-1-sm.jpg 750w, images/design/graphic/awg-cover-1.jpg 1080w" sizes="(max-width: 700px) 92vw, 34vw" width="1080" height="1440" alt="All White Galleries design: stacked translucent boxes in grainy pink, lilac and blue">
+					<img src="images/design/graphic/awg-cover-2.jpg" width="1440" height="1080" alt="All White Galleries design: block forms broken into maroon, olive and navy scan-lines" loading="lazy">
+					<img src="images/design/graphic/awg-cover-3.jpg" width="1920" height="1080" alt="All White Galleries design: interlocking blocks in grainy black, grey and white" loading="lazy">
+					<template class="image-caption"><p class="work-description">Three designs I made for <a href="art.html#open-1"><em>All White Galleries</em></a>, my second creative collection. Each one takes the same idea in a different direction: soft pastel grain, scan-lines, and black and white.</p></template>
+				</button>
 			</div>
 		</article>
 
-		<article class="works-row work work--soon columns">
+		<article class="works-row work columns">
 			<div class="col" style="--span: 4;">
 				<hr>
 				<div class="work-info">
 					<span class="caption">003</span>
-					<span class="work-title">Structural Analysis</span>
+					<span class="work-title">Osmo Performance</span>
+					<span class="caption-indented">Stateframe Technologies<br>Fall 2026<br>In Progress</span>
 				</div>
+				<div class="work-description" hidden><p>Osmo is the first product from Stateframe Technologies, an app that helps college athletes read how they feel before training and competition. I was brought on to redesign Osmo’s logo and take its visual identity further. What’s here is my first round of designs; the project is still in progress.</p></div>
+				<a href="#" class="caption work-view" data-project-open data-overlay-open="project">[View...]</a>
 			</div>
 			<div class="col work-images" style="--span: 8;">
-				<div class="work-image work-image--soon" style="--ratio: 16 / 9;" aria-label="Structural Analysis: coming soon"><span>Coming Soon</span></div>
+				<button class="work-image" type="button" style="--ratio: 16 / 9;" data-project-open data-overlay-open="project" data-thumb-only aria-label="View Osmo Performance">
+					<img src="images/design/osmo/osmo-cover.jpg" srcset="images/design/osmo/osmo-cover-sm.jpg 1000w, images/design/osmo/osmo-cover.jpg 2400w" sizes="(max-width: 700px) 92vw, 34vw" width="2400" height="1350" alt="Osmo logo: two white arcs with a blue signal line between them, beside the OSMO wordmark">
+				</button>
+				<button class="work-image" type="button" style="--ratio: 2400 / 2213;" data-size="full" data-project-open data-overlay-open="project">
+					<img src="images/design/osmo/osmo-logos-v1.jpg" width="2400" height="2213" alt="First versions of the Osmo logo in three colorways: white with a blue signal line, a sky-blue gradient, and sky blue with a white outline" loading="lazy">
+					<template class="image-caption"><p class="work-description">The name comes from the Greek <em>ōsmós</em>, ‘a push,’ the root of osmosis. The idea behind the mark is two sides, a thin layer between them, and steady movement toward balance. I dropped the S and split the O into two C’s: body and mind, with a signal line running through the middle as the layer in between. This was my first round; we’re still working through the logo and the rest of the identity.</p></template>
+				</button>
 			</div>
 		</article>
 
@@ -97,6 +168,6 @@
 		</div>
 	</main>
 
-	<script src="script.js?v=20261209"></script>
+	<script src="script.js?v=20261217"></script>
 </body>
 </html>

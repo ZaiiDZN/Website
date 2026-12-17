@@ -171,6 +171,7 @@
 				title: title.innerHTML.trim(),
 				label: title.textContent.trim(),
 				src: image.getAttribute('src'),
+				srcset: image.getAttribute('srcset') || '',
 				width: Number(image.getAttribute('width')) || 1,
 				height: Number(image.getAttribute('height')) || 1,
 			};
@@ -201,7 +202,7 @@
 		item.style.setProperty('--ratio', aspect);
 		item.style.setProperty('--aspect', aspect);
 		item.setAttribute('aria-label', `${project.label}, ${project.section}`);
-		item.innerHTML = `<img src="${project.src}" width="${project.width}" height="${project.height}" alt="" draggable="false"><span class="marquee-caption"><span class="marquee-title">${project.title}</span><span class="marquee-section">${project.section}</span></span>`;
+		item.innerHTML = `<img src="${project.src}"${project.srcset ? ` srcset="${project.srcset}" sizes="72vw"` : ''} width="${project.width}" height="${project.height}" alt="" draggable="false"><span class="marquee-caption"><span class="marquee-title">${project.title}</span><span class="marquee-section">${project.section}</span></span>`;
 		return item;
 	}
 
@@ -505,7 +506,7 @@
 	}
 
 	function populate(work) {
-		figures = [...work.querySelectorAll('.work-image:not([data-thumb-only])')].map((button) => {
+		figures = [...work.querySelectorAll('.work-image:not([data-thumb-only])')].map((button, figureIndex) => {
 			const node = document.createElement('figure');
 			node.className = 'project-figure';
 			node.style.setProperty('--ratio', button.style.getPropertyValue('--ratio'));
@@ -527,7 +528,12 @@
 				const clones = [...images].map((image) => {
 					// Lazy + async decoding: collections hold dozens of large photos, and decoding them all at once exhausts GPU memory (images paint black).
 					const clone = image.cloneNode(true);
-					clone.loading = 'lazy';
+					// The list shows a lighter copy (srcset); the open project always uses the full-size file.
+					clone.removeAttribute('srcset');
+					clone.removeAttribute('sizes');
+					clone.removeAttribute('fetchpriority');
+					clone.classList.remove('is-loaded');
+					clone.loading = figureIndex < 2 ? 'eager' : 'lazy';
 					clone.decoding = 'async';
 					clone.addEventListener('load', refreshCaption);
 					return clone;
@@ -1027,4 +1033,50 @@
 			link.setAttribute('data-coming-soon', '');
 		}
 	});
+})();
+
+// Smooth image loading: list covers, the home strip and project images fade in once loaded instead of popping in,
+// and a project's first images start downloading as soon as the pointer rests on it.
+(() => {
+	const root = document.documentElement;
+	root.classList.add('img-fade');
+	const markLoaded = (img) => img.classList.add('is-loaded');
+	const check = (img) => {
+		if (img.complete) markLoaded(img);
+	};
+	document.addEventListener('load', (event) => {
+		if (event.target.tagName === 'IMG') markLoaded(event.target);
+	}, true);
+	document.addEventListener('error', (event) => {
+		if (event.target.tagName === 'IMG') markLoaded(event.target);
+	}, true);
+	document.querySelectorAll('img').forEach(check);
+	// Images added later (overlay, home strip) that were already cached.
+	new MutationObserver((records) => {
+		records.forEach((record) => record.addedNodes.forEach((node) => {
+			if (node.nodeType !== 1) return;
+			if (node.tagName === 'IMG') check(node);
+			else node.querySelectorAll?.('img').forEach(check);
+		}));
+	}).observe(document.body, { childList: true, subtree: true });
+	// Safety net: never leave an image hidden.
+	window.addEventListener('load', () => setTimeout(() => {
+		document.querySelectorAll('img:not(.is-loaded)').forEach((img) => {
+			if (img.complete) markLoaded(img);
+		});
+	}, 300));
+
+	const warmed = new WeakSet();
+	function warm(work) {
+		if (!work || warmed.has(work)) return;
+		warmed.add(work);
+		[...work.querySelectorAll('.work-image:not([data-thumb-only]) img')].slice(0, 4).forEach((img) => {
+			const preload = new Image();
+			preload.decoding = 'async';
+			preload.src = img.getAttribute('src');
+		});
+	}
+	document.addEventListener('pointerover', (event) => warm(event.target.closest?.('.work')));
+	document.addEventListener('pointerdown', (event) => warm(event.target.closest?.('.work')));
+	document.addEventListener('focusin', (event) => warm(event.target.closest?.('.work')));
 })();

@@ -4,11 +4,11 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>Art — Zaivion Hampden</title>
-	<script src="transitions.js?v=20261209"></script>
+	<script src="transitions.js?v=20261217"></script>
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300..600;1,300..600&family=Instrument+Serif:ital@0;1&family=Space+Mono&family=UnifrakturMaguntia&family=Cormorant+Garamond:ital,wght@1,400;1,500&family=Playfair+Display:ital,wght@1,400;1,600&display=swap">
-	<link rel="stylesheet" href="styles.css?v=20261209">
+	<link rel="stylesheet" href="styles.css?v=20261217">
 </head>
 <body>
 	<header class="site-header">
@@ -68,7 +68,7 @@
 			</div>
 			<div class="col work-images" style="--span: 8;">
 				<button class="work-image" type="button" style="--ratio: 768 / 1024;" data-project-open data-overlay-open="project" data-thumb-only aria-label="View All White Galleries">
-					<img src="images/art/awg/cover.jpg" width="768" height="1024" alt="All White Galleries cover art" loading="lazy">
+					<img fetchpriority="high" src="images/art/awg/cover.jpg" width="768" height="1024" alt="All White Galleries cover art">
 				</button>
 				<button class="work-image" type="button" style="--ratio: 767 / 1024;" data-project-open data-overlay-open="project">
 					<img src="images/art/awg/piece-1-1.jpg" width="767" height="1024" alt="a flower blooms // concrete cracks, view 1" loading="lazy">
@@ -150,7 +150,7 @@
 			</div>
 			<div class="col work-images" style="--span: 8;">
 				<button class="work-image" type="button" style="--ratio: 900 / 1200;" data-project-open data-overlay-open="project" data-thumb-only aria-label="View I Think Narcissus Fell In">
-					<img src="images/art/itnfi/cover.jpg" width="900" height="1200" alt="I Think Narcissus Fell In cover art: handwritten title over a hillside and pond" loading="lazy">
+					<img src="images/art/itnfi/cover.jpg" srcset="images/art/itnfi/cover-sm.jpg 750w, images/art/itnfi/cover.jpg 900w" sizes="(max-width: 700px) 92vw, 34vw" width="900" height="1200" alt="I Think Narcissus Fell In cover art: handwritten title over a hillside and pond">
 				</button>
 				<button class="work-image" type="button" style="--ratio: 1200 / 1600;" data-project-open data-overlay-open="project">
 					<img src="images/art/itnfi/piece-1-1.jpg" width="1200" height="1600" alt="Me., view 1" loading="lazy">
@@ -219,7 +219,7 @@
 			</div>
 			<div class="col work-images" style="--span: 8;">
 				<button class="work-image" type="button" style="--ratio: 1414 / 1600;" data-project-open data-overlay-open="project" aria-label="View Archive">
-					<img src="images/art/archive/piece-1.jpg" width="1414" height="1600" alt="Reminder of the Past, raku-fired stoneware" loading="lazy">
+					<img src="images/art/archive/piece-1.jpg" srcset="images/art/archive/piece-1-sm.jpg 884w, images/art/archive/piece-1.jpg 1414w" sizes="(max-width: 700px) 92vw, 34vw" width="1414" height="1600" alt="Reminder of the Past, raku-fired stoneware">
 					<template class="image-caption"><div class="work-description piece-note"><p class="piece-name"><em>Reminder of the Past</em></p><p class="piece-meta">5.5 x 5.5 x 6.5<br>Raku-fire Stoneware, 2023</p><p class="piece-poem">Scars are evidence that wounds can heal and pain can fade.</p></div></template>
 				</button>
 				<button class="work-image" type="button" style="--ratio: 1010 / 1600;" data-project-open data-overlay-open="project">
@@ -358,6 +358,6 @@
 		</div>
 	</main>
 
-	<script src="script.js?v=20261209"></script>
+	<script src="script.js?v=20261217"></script>
 </body>
 </html>
